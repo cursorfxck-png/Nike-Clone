@@ -9,6 +9,7 @@ import { Home } from "../pages/home/Home";
 import { Navbar } from "../pages/navbar/Navbar";
 import { Order } from "../pages/orders/Order";
 import { Products } from "../pages/products/Products";
+import { AdminDashboard } from "../pages/admin/AdminDashboard";
 import { Private } from "./Private";
 import { Public } from "./Public";
 
@@ -20,10 +21,8 @@ export const Router = () => {
 
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/allProducts" element={<Products />} />
-                <Route path="/men" element={<Products />} />
-                <Route path="/women" element={<Products />} />
-                <Route path="/kids" element={<Products />} />
+                <Route path="/store" element={<Products />} />
+                <Route path="/admin" element={<AdminDashboard />} />
                 <Route path="/description" element={<Description />} />
                 <Route path="/auth" element={<Public><AuthPage /></Public>} />
                 <Route path="/favourite" element={<Private><Favourite /></Private>} />

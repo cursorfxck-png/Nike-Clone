@@ -26,7 +26,7 @@ export const Products = () => {
     
     const resetFilter = () => {
         setIsFilter(!isFilter);
-        dispatch(getRequest(path));
+        dispatch(getRequest("store"));
         setToast(toast, "Filter Reset Successfully", "success");
     };
 
@@ -36,8 +36,8 @@ export const Products = () => {
     };
 
     useEffect(() => {
-        dispatch(getRequest(path));
-    }, [path]);
+        dispatch(getRequest("store"));
+    }, []);
 
 
     return (
@@ -52,9 +52,7 @@ export const Products = () => {
             >
                 <Center textAlign={'start'}>
                     <Text w={'100%'} ml={['20px', '20px', '30px', '40px', '50px']} fontSize={['20px', '25px']} fontWeight={500}>
-                        {path === "men" ? "Men's Products"
-                            : path === "women" ? "Women's Products"
-                                : path === "kids" ? "Kids's Products" : "All Products"} [{products.length}]
+                        Astra Products [{products.length}]
                     </Text>
                 </Center>
                 <Spacer />

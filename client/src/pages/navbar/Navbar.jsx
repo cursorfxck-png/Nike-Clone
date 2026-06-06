@@ -42,10 +42,7 @@ export const Navbar = () => {
 
                 <Box display={['none', 'none', 'flex', 'flex', 'flex']}>
                     <Category handlePath={handlePath} name={'/'} text={"Home"} link={'/'} />
-                    <Category handlePath={handlePath} name={'allProducts'} text={"All Products"} link={'/allProducts'} />
-                    <Category handlePath={handlePath} name={'men'} text={"Men"} link={'/men'} />
-                    <Category handlePath={handlePath} name={'women'} text={"Women"} link={'women'} />
-                    <Category handlePath={handlePath} name={'kids'} text={"Kids"} link={'/kids'} />
+                    <Category handlePath={handlePath} name={'store'} text={"Store"} link={'/store'} />
                 </Box>
 
                 <Spacer />

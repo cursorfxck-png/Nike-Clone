@@ -1,5 +1,5 @@
-import nikeLogo from '../assets/Nike-logo.png';
-import nikeLogoPayment from '../assets/nikeLogoPayment.png'
+import astraLogo from '/astra-logo.webp';
 
-
-export { nikeLogo, nikeLogoPayment };
+export { astraLogo };
+export const nikeLogo = astraLogo; // Alias for backward compatibility
+export const nikeLogoPayment = astraLogo;
